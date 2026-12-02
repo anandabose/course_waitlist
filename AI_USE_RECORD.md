@@ -30,6 +30,7 @@ These decisions were made by the AI during drafting.
 - Randomized test: 200 seeds of 100 operations, checking capacity, uniqueness, eligibility and queue order.
 
 ## Candidate review (to be completed by the candidate)
+Accepted
 
 | Check | Accepted / edited / rejected | Files affected | How I verified it |
 |---|---|---|---|
