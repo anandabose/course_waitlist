@@ -1,0 +1,14 @@
+register asha CS101
+register bina CS101
+register chen CS101
+register dev
+register esha CS101
+enroll asha
+enroll bina
+enroll chen
+enroll chen
+enroll dev
+enroll esha
+drop asha
+drop asha
+status
