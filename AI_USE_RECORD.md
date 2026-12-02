@@ -33,10 +33,10 @@ These decisions were made by the AI during drafting.
 
 | Check | Accepted / edited / rejected | Files affected | How I verified it |
 |---|---|---|---|
-| Assumptions in DESIGN.md | | | |
-| Promotion rule | | | |
-| Locking approach | | | |
-| Tests | | | |
-| Documents and limitations | | | |
+| Assumptions in DESIGN.md | Accepted | `DESIGN.md`, `LIMITATIONS.md` | Independently checked prerequisite, registration, queue, and drop behavior against the assessment |
+| Promotion rule | Accepted with the documented skip-and-retain policy | `enrollment.py`, `DESIGN.md`, `tests/test_enrollment.py` | Verified FIFO promotion and ineligible learner retention in focused and randomized tests |
+| Locking approach | Accepted after the concurrency test was corrected | `enrollment.py`, `tests/test_enrollment.py` | Verified with parallel duplicate, capacity, drop, and forced interleaving tests |
+| Tests | Accepted, with the forced interleaving test added | `tests/test_enrollment.py`, `tests/test_cli.py` | Ran the complete 30-test unittest suite successfully |
+| Documents and limitations | Accepted | `README.md`, `DESIGN.md`, `LIMITATIONS.md`, `AI_USE_RECORD.md` | Reviewed setup commands, assumptions, service boundary, risks, and AI-use evidence |
 
-Further prompts I used:
+**Further prompts:** No additional candidate prompts were retained in this record.
